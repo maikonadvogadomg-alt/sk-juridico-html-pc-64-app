@@ -19,9 +19,9 @@
     "electron-builder": "25.1.8"
   },
   "build": {
-    "appId": "com.maikon.skjuridico.html.pc",
-    "productName": "SK Jurídico HTML",
-    "executableName": "SKJuridicoHTML",
+    "appId": "com.maikon.skjuridico.html.pc.njuri",
+    "productName": "SK Jurídico HTML (Juri)",
+    "executableName": "SKJuridicoHTML-njuri",
     "directories": {
       "output": "release"
     },
@@ -43,13 +43,13 @@
       "perMachine": false,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "SK Jurídico HTML",
-      "artifactName": "SKJuridicoHTML-Instalar.exe",
+      "shortcutName": "SK Jurídico HTML (Juri)",
+      "artifactName": "SKJuridicoHTML-njuri-Instalar.exe",
       "include": "electron/instalar.nsh"
     },
     "portable": {
-      "artifactName": "SKJuridicoHTML-sem-instalar.exe"
+      "artifactName": "SKJuridicoHTML-njuri-sem-instalar.exe"
     }
   },
-  "portaDoPrograma": 7720
+  "portaDoPrograma": 9666
 }
